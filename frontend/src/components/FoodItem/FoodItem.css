@@ -1,0 +1,134 @@
+.food-item{
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 0px 10px #00000015;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    animation: fadeIn 1s;
+    border: 1px solid transparent;
+}
+
+.food-item:hover{
+    transform: translateY(-4px) scale(1.01);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+    border-color: #ffd8cc;
+}
+
+.food-item-container{
+    width: 100%;
+    position: relative;
+}
+
+.food-item-new-badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff4d4d;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+.fooditem-image{
+    width: 100%;
+    height: 180px;
+    border-radius: 15px 15px 0px;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+.food-item:hover .fooditem-image{
+    transform: scale(1.02);
+}
+
+.food-item-info{
+    padding: 20px;
+}
+
+.food-item-rating{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.food-item-rating p{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.food-item-rating img{
+    width: 70px;
+}
+
+.food-item-description{
+    font-size: 12px;
+    color: #676767;
+    line-height: 1.5;
+}
+
+.food-item-price-wrap{
+    margin: 10px 0px;
+}
+
+.food-item-price-row{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.food-item-price{
+    font-size: 22px;
+    font-weight: 500;
+    color: tomato;
+    margin: 0;
+}
+
+.food-item-price-old{
+    font-size: 14px;
+    color: #9a9a9a;
+    text-decoration: line-through;
+    margin: 0 0 4px;
+}
+
+.food-item-discount-badge{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #fef2f2;
+    color: tomato;
+    border: 1px solid tomato;
+    border-radius: 999px;
+    padding: 3px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+
+.food-item-container .add{
+    width: 30px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.food-item-counter{
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    gap: 10px;
+    padding: 6px;
+    background-color: white;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+}
+.food-item-counter img{
+    width: 30px;
+}

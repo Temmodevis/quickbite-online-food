@@ -1,0 +1,118 @@
+.header{
+    height: 34vw;
+    margin: 30px auto;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.header .banner-slider{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 6vw;
+    animation: fadeIn 3s ease-in-out;
+}
+
+.header-contents h2{
+    font-size: max(4.5vw,22px);
+    color: white;
+    font-weight: 500;
+}
+
+.header-contents p{
+    font-size: 1vw;
+    color: white;
+}
+
+.header-contents button{
+    background-color: white;
+    color: #747474;
+    border: none;
+    font-weight: 500;
+    padding: 1vw 2.3vw;
+    border-radius: 50px;
+    font-size: max(1vw,13px);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 1050px){
+    .header{
+        height: 38vw;
+    }
+
+    .header-contents{
+        max-width: 60%;
+    }
+
+    .header-contents p{
+        font-size: 1.4vw;
+    }
+
+    .header-contents button{
+        padding: 10px 22px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 750px){
+    .header{
+        height: 50vw;
+        border-radius: 18px;
+    }
+
+    .header-contents{
+        max-width: 70%;
+        left: 7vw;
+        bottom: 12%;
+        gap: 10px;
+    }
+
+    .header-contents h2{
+        font-size: max(5vw, 20px);
+    }
+
+    .header-contents p{
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .header-contents button{
+        padding: 9px 18px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 500px){
+    .header{
+        height: 68vw;
+        margin: 20px auto;
+        border-radius: 14px;
+    }
+
+    .header-contents{
+        max-width: 82%;
+        left: 6vw;
+        bottom: 10%;
+    }
+
+    .header-contents p{
+        display: none;
+    }
+
+    .header-contents button{
+        padding: 8px 16px;
+        font-size: 12px;
+    }
+}

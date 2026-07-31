@@ -1,0 +1,105 @@
+.quickbite-info {
+    background: #fff7f3;
+    padding: 40px 20px;
+    margin-top: 25px;
+    border-top: 1px solid #ddd;
+}
+
+.quickbite-info-inner {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+.quickbite-info-content h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.quickbite-info-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.quickbite-info-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.quickbite-info-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.quickbite-info-card h3 {
+    color: tomato;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.quickbite-info-card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.quickbite-info-faq {
+    margin-top: 20px;
+}
+
+.quickbite-info-faq-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.quickbite-info-faq-item strong {
+    display: block;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.quickbite-info-faq-item span {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Help email styling for visibility and affordance */
+.quickbite-info-help a[href^="mailto:"], .quickbite-info-help a.mailto {
+    color: tomato;
+    font-weight: 600;
+    display: inline-block;
+    transition: transform 0.15s ease, color 0.15s ease;
+}
+
+.quickbite-info-help a[href^="mailto:"]:hover, .quickbite-info-help a.mailto:hover {
+    transform: scale(1.06);
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 900px) {
+    .quickbite-info-inner {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .quickbite-info {
+        padding: 30px 15px;
+    }
+
+    .quickbite-info-content h2 {
+        font-size: 24px;
+    }
+}
